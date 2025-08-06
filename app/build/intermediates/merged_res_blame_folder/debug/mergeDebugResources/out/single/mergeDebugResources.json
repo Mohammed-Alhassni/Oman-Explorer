@@ -1,0 +1,266 @@
+[
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_signin1.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/signin1.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_climbing.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/climbing.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_workinghouer.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_workinghouer.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_cont.png.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/cont.png"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_diving.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_diving.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_caving10.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/caving10.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_swimming.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_swimming.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_eeex.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/eeex.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_camping.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/camping.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_splash.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_paragliding.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_paragliding.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/xml_backup_rules.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_camping10.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/camping10.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_caving.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_caving.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_hiking.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_hiking.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_swimming.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/swimming.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_grid_item.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/grid_item.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_payment.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/payment.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_welcome.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/welcome.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_payment.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_timeofwork1.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/timeofwork1.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_explore.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_explore.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_climbing.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_climbing.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_exp1.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/exp1.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_toolbar.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_toolbar.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_workhouer1.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/workhouer1.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_camping.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_camping.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_home.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_aboutus101.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/aboutus101.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_kayak10.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/kayak10.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_contact_us.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_contact_us.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_hiking10.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/hiking10.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_diving.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/diving.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_caving.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/caving.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_logosp.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/logosp.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_about_us.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_about_us.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_welcome1.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/welcome1.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_diving10.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/diving10.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_login.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_sw.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/sw.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_registeration.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_registeration.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_kayak.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/kayak.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_par2.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/par2.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_eexx.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/eexx.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_hiking.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/hiking.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.omanexplorer.app-main-33:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_par.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/par.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_climbing10.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/climbing10.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_kayak.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_kayak.xml"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/drawable_workhouer.jpg.flat",
+        "source": "com.example.omanexplorer.app-main-33:/drawable/workhouer.jpg"
+    },
+    {
+        "merged": "com.example.omanexplorer.app-debug-31:/layout_activity_grid_adapter.xml.flat",
+        "source": "com.example.omanexplorer.app-main-33:/layout/activity_grid_adapter.xml"
+    }
+]

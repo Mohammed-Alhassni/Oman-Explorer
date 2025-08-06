@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OmanExplorer"
+        tools:targetApi="31">
+        <activity
+            android:name=".Swimming"
+            android:exported="false" />
+        <activity
+            android:name=".Paragliding"
+            android:exported="false" />
+        <activity
+            android:name=".workinghouer"
+            android:exported="false" />
+        <activity
+            android:name=".workinghours"
+            android:exported="false" />
+        <activity
+            android:name=".climbing"
+            android:exported="false" />
+        <activity
+            android:name=".caving"
+            android:exported="false" />
+        <activity
+            android:name=".diving"
+            android:exported="false" />
+        <activity
+            android:name=".hiking"
+            android:exported="false" />
+        <activity
+            android:name=".kayak"
+            android:exported="false" />
+        <activity
+            android:name=".Camping"
+            android:exported="false" />
+        <activity
+            android:name=".Toolbar"
+            android:exported="false" />
+        <activity
+            android:name=".GridItemActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GridAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".Payment"
+            android:exported="false" />
+        <activity
+            android:name=".AboutUs"
+            android:exported="false" />
+        <activity
+            android:name=".ContactUs"
+            android:exported="false" />
+        <activity
+            android:name=".Explore"
+            android:exported="false" />
+        <activity
+            android:name=".Home"
+            android:exported="false" />
+        <activity
+            android:name=".Splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".Registeration"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
